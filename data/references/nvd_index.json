@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "catalog_version": "1.0.0",
+    "created_at": "2026-12-10",
+    "source": "NVD CVE API 2.0 (entrée explicitement épinglée) et fixture synthétique locale",
+    "source_url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "snapshot_date": "2026-12-10",
+    "scope": "Index local partiel; aucune mise à jour ni requête réseau automatique.",
+    "synthetic_entries_note": "Les entrées marquées synthetic_fixture ne représentent pas des enregistrements NVD."
+  },
+  "entries": {
+    "CVE-2021-44228": {
+      "data_status": "nvd_snapshot",
+      "source": "NVD CVE API 2.0",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2021-44228",
+      "published": "2021-12-10T10:15:09.143",
+      "last_modified": "2026-08-11T19:33:44.513",
+      "vuln_status": "Analyzed",
+      "summary": "Apache Log4j2 JNDI lookup vulnerability in affected versions can permit remote code execution.",
+      "metrics": {
+        "cvssMetricV31": [
+          {
+            "type": "Primary",
+            "source": "nvd@nist.gov",
+            "cvssData": {
+              "version": "3.1",
+              "baseScore": 10.0,
+              "baseSeverity": "CRITICAL",
+              "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+            }
+          }
+        ]
+      }
+    },
+    "CVE-2099-00001": {
+      "data_status": "synthetic_fixture",
+      "synthetic_fixture": true,
+      "source": "Donnée de test locale; pas un enregistrement NVD",
+      "summary": "Identifiant CVE synthétique réservé aux tests d'enrichissement hors ligne.",
+      "cvss_score": null,
+      "severity": null
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "catalog_version": "1.0.0",
+    "created_at": "2026-12-10",
+    "name": "Crosswalk CIS local — sous-ensemble des fixtures",
+    "source": "Annotations CIS-7.0 et règles Prowler observées dans data/local/baseline.json",
+    "source_tool_version": "Prowler 5.54.0",
+    "benchmark": "CIS AWS Foundations Benchmark",
+    "benchmark_version": "7.0",
+    "scope": "Sous-ensemble vérifiable des correspondances embarquées dans les fixtures; ce fichier ne reproduit pas le benchmark complet.",
+    "severity_note": "base_severity reprend la gravité de la règle source de la fixture; risk_adjustment est un ajustement local, nul par défaut."
+  },
+  "controls": [
+    {
+      "benchmark": "CIS AWS Foundations Benchmark",
+      "benchmark_id": "CIS-7.0",
+      "benchmark_version": "7.0",
+      "control_id": "2.7",
+      "title": "AWS account root user has not been used in the last day",
+      "description": "Vérifier l'absence d'utilisation récente du compte root, conformément à la règle source présente dans la fixture.",
+      "service": "iam",
+      "base_severity": "HIGH",
+      "risk_adjustment": 0,
+      "rule_ids": ["iam_avoid_root_usage"],
+      "source": "Correspondance CIS-7.0 explicitement intégrée à la fixture locale."
+    },
+    {
+      "benchmark": "CIS AWS Foundations Benchmark",
+      "benchmark_id": "CIS-7.0",
+      "benchmark_version": "7.0",
+      "control_id": "2.8",
+      "title": "IAM password policy requires passwords to be at least 14 characters long",
+      "description": "Vérifier la longueur minimale de mot de passe configurée par la règle source de la fixture.",
+      "service": "iam",
+      "base_severity": "MEDIUM",
+      "risk_adjustment": 0,
+      "rule_ids": ["iam_password_policy_minimum_length_14"],
+      "source": "Correspondance CIS-7.0 explicitement intégrée à la fixture locale."
+    },
+    {
+      "benchmark": "CIS AWS Foundations Benchmark",
+      "benchmark_id": "CIS-7.0",
+      "benchmark_version": "7.0",
+      "control_id": "2.10",
+      "title": "IAM user has MFA enabled for console access or no console password is set",
+      "description": "Vérifier l'activation du MFA pour les utilisateurs IAM disposant d'un accès console, selon la règle source de la fixture.",
+      "service": "iam",
+      "base_severity": "HIGH",
+      "risk_adjustment": 0,
+      "rule_ids": ["iam_user_mfa_enabled_console_access"],
+      "source": "Correspondance CIS-7.0 explicitement intégrée à la fixture locale."
+    },
+    {
+      "benchmark": "CIS AWS Foundations Benchmark",
+      "benchmark_id": "CIS-7.0",
+      "benchmark_version": "7.0",
+      "control_id": "2.12",
+      "title": "IAM user does not have active access keys older than 90 days",
+      "description": "Vérifier que les clés d'accès IAM actives respectent la rotation définie par la règle source de la fixture.",
+      "service": "iam",
+      "base_severity": "MEDIUM",
+      "risk_adjustment": 0,
+      "rule_ids": ["iam_rotate_access_key_90_days"],
+      "source": "Correspondance CIS-7.0 explicitement intégrée à la fixture locale."
+    }
+  ]
+}

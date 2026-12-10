@@ -4,3 +4,5 @@ __pycache__/
 .env
 output/
 data/aws_scans/
+*.db
+*.sqlite*

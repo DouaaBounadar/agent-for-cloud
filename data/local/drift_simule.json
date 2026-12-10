@@ -1,269 +1,4 @@
 [{
-    "message": "Root user in the account wasn't accessed in the last 1 days.",
-    "metadata": {
-        "event_code": "iam_avoid_root_usage",
-        "product": {
-            "name": "Prowler",
-            "uid": "prowler",
-            "vendor_name": "Prowler",
-            "version": "5.54.0"
-        },
-        "profiles": [
-            "cloud",
-            "datetime"
-        ],
-        "tenant_uid": "",
-        "version": "1.5.0"
-    },
-    "severity_id": 4,
-    "severity": "High",
-    "status": "New",
-    "status_code": "PASS",
-    "status_detail": "Root user in the account wasn't accessed in the last 1 days.",
-    "status_id": 1,
-    "unmapped": {
-        "related_url": "",
-        "categories": [
-            "identity-access"
-        ],
-        "depends_on": [],
-        "related_to": [],
-        "additional_urls": [
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/root-user-best-practices.html",
-            "https://www.trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/aws/IAM/root-account-used-recently.html"
-        ],
-        "notes": "",
-        "compliance": {
-            "AWS-Account-Security-Onboarding": [
-                "Block root user"
-            ],
-            "AWS-AI-Security-Framework-1.0": [
-                "AISF-IAM-04"
-            ],
-            "AWS-Well-Architected-Framework-Security-Pillar": [
-                "SEC02-BP01"
-            ],
-            "C5-2025": [
-                "IAM-03.01B",
-                "IAM-03.03B",
-                "IAM-06.02B",
-                "IAM-06.04B"
-            ],
-            "CCC-v2025.10": [
-                "CCC.Core.CN05.AR02"
-            ],
-            "CIS-1.4": [
-                "1.7"
-            ],
-            "CIS-1.5": [
-                "1.7"
-            ],
-            "CIS-2.0": [
-                "1.7"
-            ],
-            "CIS-3.0": [
-                "1.7"
-            ],
-            "CIS-4.0.1": [
-                "1.7"
-            ],
-            "CIS-5.0": [
-                "1.6"
-            ],
-            "CIS-6.0": [
-                "2.6"
-            ],
-            "CIS-7.0": [
-                "2.7"
-            ],
-            "ENS-RD2022": [
-                "op.acc.2.aws.iam.4",
-                "op.acc.4.aws.iam.7"
-            ],
-            "ISO27001-2013": [
-                "A.9.2.H",
-                "A.9.4.H"
-            ],
-            "ISO27001-2022": [
-                "A.5.15"
-            ],
-            "KISA-ISMS-P-2023": [
-                "2.5.1",
-                "2.5.5",
-                "2.10.2"
-            ],
-            "KISA-ISMS-P-2023-korean": [
-                "2.5.1",
-                "2.5.5",
-                "2.10.2"
-            ],
-            "MITRE-ATTACK": [
-                "T1078",
-                "T1098"
-            ],
-            "NIS2": [
-                "6.7.2.e",
-                "11.3.2.b",
-                "11.3.2.c",
-                "11.4.2.a"
-            ],
-            "ProwlerThreatScore-1.0": [
-                "1.2.5"
-            ],
-            "SecNumCloud-3.2": [
-                "9.6"
-            ]
-        },
-        "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
-        "provider_uid": "651616155755",
-        "provider": "aws"
-    },
-    "activity_name": "Create",
-    "activity_id": 1,
-    "finding_info": {
-        "analytic": {
-            "category": "iam",
-            "name": "AWS account root user has not been used in the last day",
-            "type": "Rule",
-            "type_id": 1,
-            "uid": "iam_avoid_root_usage"
-        },
-        "created_time": 1796913892,
-        "created_time_dt": "2026-12-10T14:44:52.480470",
-        "desc": "**AWS IAM root user** activity is assessed by inspecting `last-used` timestamps for the root password and access keys. The finding indicates when the root identity has been used recently for console or programmatic access.",
-        "attacks": [
-            {
-                "tactic": {
-                    "name": "Defense Evasion"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Persistence"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Privilege Escalation"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Initial Access"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Persistence"
-                },
-                "technique": {
-                    "name": "Account Manipulation",
-                    "src_url": "https://attack.mitre.org/techniques/T1098/",
-                    "uid": "T1098"
-                }
-            }
-        ],
-        "title": "AWS account root user has not been used in the last day",
-        "types": [
-            "Software and Configuration Checks/AWS Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
-        ],
-        "uid": "prowler-aws-iam_avoid_root_usage-651616155755-eu-west-3-<root_account>"
-    },
-    "resources": [
-        {
-            "cloud_partition": "aws",
-            "region": "eu-west-3",
-            "data": {
-                "details": "",
-                "metadata": {
-                    "user": "<root_account>",
-                    "arn": "arn:aws:iam::651616155755:root",
-                    "user_creation_time": "2026-11-23T19:50:22Z",
-                    "password_enabled": "false",
-                    "password_last_used": "no_information",
-                    "password_last_changed": "N/A",
-                    "password_next_rotation": "not_supported",
-                    "mfa_active": "false",
-                    "access_key_1_active": "false",
-                    "access_key_1_last_rotated": "N/A",
-                    "access_key_1_last_used_date": "N/A",
-                    "access_key_1_last_used_region": "N/A",
-                    "access_key_1_last_used_service": "N/A",
-                    "access_key_2_active": "false",
-                    "access_key_2_last_rotated": "N/A",
-                    "access_key_2_last_used_date": "N/A",
-                    "access_key_2_last_used_region": "N/A",
-                    "access_key_2_last_used_service": "N/A",
-                    "cert_1_active": "false",
-                    "cert_1_last_rotated": "N/A",
-                    "cert_2_active": "false",
-                    "cert_2_last_rotated": "N/A"
-                }
-            },
-            "group": {
-                "name": "iam"
-            },
-            "labels": [],
-            "name": "<root_account>",
-            "type": "AwsIamUser",
-            "uid": "arn:aws:iam::651616155755:root"
-        }
-    ],
-    "category_name": "Findings",
-    "category_uid": 2,
-    "class_name": "Detection Finding",
-    "class_uid": 2004,
-    "cloud": {
-        "account": {
-            "name": "",
-            "type": "AWS Account",
-            "type_id": 10,
-            "uid": "651616155755",
-            "labels": []
-        },
-        "org": {
-            "name": "",
-            "ou_uid": "",
-            "ou_name": "",
-            "uid": ""
-        },
-        "provider": "aws",
-        "region": "eu-west-3"
-    },
-    "remediation": {
-        "desc": "Minimize `root` usage by applying **least privilege** with admin roles or federated SSO and temporary credentials.\n- Enforce **MFA** on root\n- Avoid or remove root access keys\n- Require multi-person approval\n- **Monitor and alert** on any root sign-in\n- Use org guardrails for **defense in depth**",
-        "references": [
-            "https://hub.prowler.com/check/iam_avoid_root_usage"
-        ]
-    },
-    "risk_details": "Recent **root usage** expands blast radius:\n- Data exfiltration (**confidentiality**)\n- Policy/key tampering (**integrity**)\n- Resource deletion and billing changes (**availability**)\nRoutine use reduces anomaly visibility and eases **account takeover** impact.",
-    "time": 1796913892,
-    "time_dt": "2026-12-10T14:44:52.480470",
-    "type_uid": 200401,
-    "type_name": "Detection Finding: Create"
-},{
     "message": "AWS policy AWSOrganizationsServiceTrustPolicy is attached but does not allow '*:*' administrative privileges.",
     "metadata": {
         "event_code": "iam_aws_attached_policy_no_administrative_privileges",
@@ -21940,7 +21675,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -21950,7 +21685,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/ViewOnlyAccess",
             "type": "AwsIamUser",
@@ -22266,7 +22001,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -22276,7 +22011,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/AmazonRDSReadOnlyAccess",
             "type": "AwsIamUser",
@@ -22592,7 +22327,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -22602,7 +22337,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/SecurityAudit",
             "type": "AwsIamUser",
@@ -23843,196 +23578,200 @@
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
 },{
-    "message": "IAM Role AWSManagedAccountManagementAccessRole does not have AdministratorAccess policy.",
+    "message": "IAM Role AWSManagedAccountManagementAccessRole has AdministratorAccess policy attached.",
     "metadata": {
-        "event_code": "iam_role_administratoraccess_policy",
-        "product": {
-            "name": "Prowler",
-            "uid": "prowler",
-            "vendor_name": "Prowler",
-            "version": "5.54.0"
-        },
-        "profiles": [
-            "cloud",
-            "datetime"
-        ],
-        "tenant_uid": "",
-        "version": "1.5.0"
+      "event_code": "iam_role_administratoraccess_policy",
+      "product": {
+        "name": "Prowler",
+        "uid": "prowler",
+        "vendor_name": "Prowler",
+        "version": "5.54.0"
+      },
+      "profiles": [
+        "cloud",
+        "datetime"
+      ],
+      "tenant_uid": "",
+      "version": "1.5.0"
     },
     "severity_id": 4,
     "severity": "High",
     "status": "New",
-    "status_code": "PASS",
-    "status_detail": "IAM Role AWSManagedAccountManagementAccessRole does not have AdministratorAccess policy.",
+    "status_code": "FAIL",
+    "status_detail": "IAM Role AWSManagedAccountManagementAccessRole has AdministratorAccess policy attached.",
     "status_id": 1,
     "unmapped": {
-        "related_url": "",
-        "categories": [
-            "identity-access"
+      "related_url": "",
+      "categories": [
+        "identity-access"
+      ],
+      "depends_on": [],
+      "related_to": [],
+      "additional_urls": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_job-functions.html#jf_administrator",
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege"
+      ],
+      "notes": "CAF Security Epic: IAM",
+      "compliance": {
+        "AWS-AI-Security-Framework-1.0": [
+          "AISF-IAM-02"
         ],
-        "depends_on": [],
-        "related_to": [],
-        "additional_urls": [
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_job-functions.html#jf_administrator",
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege"
+        "AWS-Foundational-Technical-Review": [
+          "IAM-0012"
         ],
-        "notes": "CAF Security Epic: IAM",
-        "compliance": {
-            "AWS-AI-Security-Framework-1.0": [
-                "AISF-IAM-02"
-            ],
-            "AWS-Foundational-Technical-Review": [
-                "IAM-0012"
-            ],
-            "C5-2025": [
-                "OIS-02.01B",
-                "OIS-04.03B",
-                "SP-01.04B",
-                "HR-01.01B",
-                "HR-04.01B",
-                "IAM-01.01B",
-                "IAM-01.04B",
-                "IAM-03.01B",
-                "IAM-06.01B",
-                "IAM-10.01B"
-            ],
-            "CCC-v2025.10": [
-                "CCC.Core.CN05.AR01",
-                "CCC.Core.CN05.AR02",
-                "CCC.Vector.CN02.AR01"
-            ],
-            "KISA-ISMS-P-2023": [
-                "2.5.1",
-                "2.5.5",
-                "2.5.6",
-                "2.10.2"
-            ],
-            "KISA-ISMS-P-2023-korean": [
-                "2.5.1",
-                "2.5.5",
-                "2.5.6",
-                "2.10.2"
-            ],
-            "NIS2": [
-                "1.2.1",
-                "11.3.1"
-            ],
-            "NIST-CSF-2.0": [
-                "rr_1",
-                "rr_2",
-                "po_1",
-                "ac_1",
-                "ac_4"
-            ],
-            "SecNumCloud-3.2": [
-                "9.3"
-            ]
-        },
-        "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
-        "provider_uid": "651616155755",
-        "provider": "aws"
+        "C5-2025": [
+          "OIS-02.01B",
+          "OIS-04.03B",
+          "SP-01.04B",
+          "HR-01.01B",
+          "HR-04.01B",
+          "IAM-01.01B",
+          "IAM-01.04B",
+          "IAM-03.01B",
+          "IAM-06.01B",
+          "IAM-10.01B"
+        ],
+        "CCC-v2025.10": [
+          "CCC.Core.CN05.AR01",
+          "CCC.Core.CN05.AR02",
+          "CCC.Vector.CN02.AR01"
+        ],
+        "KISA-ISMS-P-2023": [
+          "2.5.1",
+          "2.5.5",
+          "2.5.6",
+          "2.10.2"
+        ],
+        "KISA-ISMS-P-2023-korean": [
+          "2.5.1",
+          "2.5.5",
+          "2.5.6",
+          "2.10.2"
+        ],
+        "NIS2": [
+          "1.2.1",
+          "11.3.1"
+        ],
+        "NIST-CSF-2.0": [
+          "rr_1",
+          "rr_2",
+          "po_1",
+          "ac_1",
+          "ac_4"
+        ],
+        "SecNumCloud-3.2": [
+          "9.3"
+        ]
+      },
+      "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
+      "provider_uid": "651616155755",
+      "provider": "aws"
     },
     "activity_name": "Create",
     "activity_id": 1,
     "finding_info": {
-        "analytic": {
-            "category": "iam",
-            "name": "IAM role does not have AdministratorAccess policy attached",
-            "type": "Rule",
-            "type_id": 1,
-            "uid": "iam_role_administratoraccess_policy"
-        },
-        "created_time": 1796913892,
-        "created_time_dt": "2026-12-10T14:44:52.480470",
-        "desc": "**IAM roles** (excluding service roles) are evaluated for attachment of the AWS-managed `AdministratorAccess` policy.\n\nAttachment indicates the role holds unrestricted permissions across services and resources.",
-        "title": "IAM role does not have AdministratorAccess policy attached",
-        "types": [
-            "Software and Configuration Checks/AWS Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
-        ],
-        "uid": "prowler-aws-iam_role_administratoraccess_policy-651616155755-eu-west-3-AWSManagedAccountManagementAccessRole"
+      "analytic": {
+        "category": "iam",
+        "name": "IAM role does not have AdministratorAccess policy attached",
+        "type": "Rule",
+        "type_id": 1,
+        "uid": "iam_role_administratoraccess_policy"
+      },
+      "created_time": 1796913892,
+      "created_time_dt": "2026-12-10T14:44:52.480470",
+      "desc": "**IAM roles** (excluding service roles) are evaluated for attachment of the AWS-managed `AdministratorAccess` policy.\n\nAttachment indicates the role holds unrestricted permissions across services and resources.",
+      "title": "IAM role does not have AdministratorAccess policy attached",
+      "types": [
+        "Software and Configuration Checks/AWS Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
+      ],
+      "uid": "prowler-aws-iam_role_administratoraccess_policy-651616155755-eu-west-3-AWSManagedAccountManagementAccessRole"
     },
     "resources": [
-        {
-            "cloud_partition": "aws",
-            "region": "eu-west-3",
-            "data": {
-                "details": "",
-                "metadata": {
-                    "name": "AWSManagedAccountManagementAccessRole",
-                    "arn": "arn:aws:iam::651616155755:role/managed/AWSManagedAccountManagementAccessRole",
-                    "assume_role_policy": {
-                        "Version": "2012-10-17",
-                        "Statement": [
-                            {
-                                "Effect": "Allow",
-                                "Principal": {
-                                    "AWS": "arn:aws:iam::864947173554:root"
-                                },
-                                "Action": "sts:AssumeRole",
-                                "Condition": {
-                                    "StringEquals": {
-                                        "aws:CalledViaLast": "aws-role-management.amazonaws.com"
-                                    }
-                                }
-                            }
-                        ]
-                    },
-                    "is_service_role": false,
-                    "attached_policies": [
-                        {
-                            "PolicyName": "AWSManagedAccountManagementAccess",
-                            "PolicyArn": "arn:aws:iam::aws:policy/AWSManagedAccountManagementAccess"
-                        }
-                    ],
-                    "inline_policies": [],
-                    "permissions_boundary": null,
-                    "tags": []
-                }
-            },
-            "group": {
-                "name": "iam"
-            },
-            "labels": [],
+      {
+        "cloud_partition": "aws",
+        "region": "eu-west-3",
+        "data": {
+          "details": "",
+          "metadata": {
             "name": "AWSManagedAccountManagementAccessRole",
-            "type": "AwsIamRole",
-            "uid": "arn:aws:iam::651616155755:role/managed/AWSManagedAccountManagementAccessRole"
-        }
+            "arn": "arn:aws:iam::651616155755:role/managed/AWSManagedAccountManagementAccessRole",
+            "assume_role_policy": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Principal": {
+                    "AWS": "arn:aws:iam::864947173554:root"
+                  },
+                  "Action": "sts:AssumeRole",
+                  "Condition": {
+                    "StringEquals": {
+                      "aws:CalledViaLast": "aws-role-management.amazonaws.com"
+                    }
+                  }
+                }
+              ]
+            },
+            "is_service_role": false,
+            "attached_policies": [
+              {
+                "PolicyName": "AWSManagedAccountManagementAccess",
+                "PolicyArn": "arn:aws:iam::aws:policy/AWSManagedAccountManagementAccess"
+              },
+              {
+                "PolicyName": "AdministratorAccess",
+                "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+              }
+            ],
+            "inline_policies": [],
+            "permissions_boundary": null,
+            "tags": []
+          }
+        },
+        "group": {
+          "name": "iam"
+        },
+        "labels": [],
+        "name": "AWSManagedAccountManagementAccessRole",
+        "type": "AwsIamRole",
+        "uid": "arn:aws:iam::651616155755:role/managed/AWSManagedAccountManagementAccessRole"
+      }
     ],
     "category_name": "Findings",
     "category_uid": 2,
     "class_name": "Detection Finding",
     "class_uid": 2004,
     "cloud": {
-        "account": {
-            "name": "",
-            "type": "AWS Account",
-            "type_id": 10,
-            "uid": "651616155755",
-            "labels": []
-        },
-        "org": {
-            "name": "",
-            "ou_uid": "",
-            "ou_name": "",
-            "uid": ""
-        },
-        "provider": "aws",
-        "region": "eu-west-3"
+      "account": {
+        "name": "",
+        "type": "AWS Account",
+        "type_id": 10,
+        "uid": "651616155755",
+        "labels": []
+      },
+      "org": {
+        "name": "",
+        "ou_uid": "",
+        "ou_name": "",
+        "uid": ""
+      },
+      "provider": "aws",
+      "region": "eu-west-3"
     },
     "remediation": {
-        "desc": "Apply **least privilege**: avoid attaching `AdministratorAccess` to roles. Grant only task-scoped permissions with custom policies and enforce **separation of duties**.\n\nUse **permissions boundaries**, **SCPs**, and policy conditions to constrain power. Require MFA for break-glass admins, time-bound elevation with approval, and refine access using **Access Analyzer**.",
-        "references": [
-            "https://hub.prowler.com/check/iam_role_administratoraccess_policy"
-        ]
+      "desc": "Apply **least privilege**: avoid attaching `AdministratorAccess` to roles. Grant only task-scoped permissions with custom policies and enforce **separation of duties**.\n\nUse **permissions boundaries**, **SCPs**, and policy conditions to constrain power. Require MFA for break-glass admins, time-bound elevation with approval, and refine access using **Access Analyzer**.",
+      "references": [
+        "https://hub.prowler.com/check/iam_role_administratoraccess_policy"
+      ]
     },
     "risk_details": "Granting full administrative permissions on a role undermines confidentiality, integrity, and availability. If the role is assumed or its credentials are stolen, an attacker can read sensitive data, change policies, disable auditing, delete resources and backups, and create new privileged identities, enabling swift account takeover.",
     "time": 1796913892,
     "time_dt": "2026-12-10T14:44:52.480470",
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
-},{
+  },{
     "message": "IAM Role AWSManagedAdvancedFeaturesActivationRole does not have AdministratorAccess policy.",
     "metadata": {
         "event_code": "iam_role_administratoraccess_policy",
@@ -25149,158 +24888,150 @@
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
 },{
-    "message": "IAM Role AWSReservedSSM_DefaultHostManagement_eu-north-1 confines every AWS service principal in its trust policy to a specific account.",
+    "message": "IAM Role AWSReservedSSM_DefaultHostManagement_eu-north-1 has no source account or source ARN restriction in its trust policy.",
     "metadata": {
-        "event_code": "iam_role_service_trust_restricts_source_to_account",
-        "product": {
-            "name": "Prowler",
-            "uid": "prowler",
-            "vendor_name": "Prowler",
-            "version": "5.54.0"
-        },
-        "profiles": [
-            "cloud",
-            "datetime"
-        ],
-        "tenant_uid": "",
-        "version": "1.5.0"
+      "event_code": "iam_role_service_trust_restricts_source_to_account",
+      "product": {
+        "name": "Prowler",
+        "uid": "prowler",
+        "vendor_name": "Prowler",
+        "version": "5.54.0"
+      },
+      "profiles": [
+        "cloud",
+        "datetime"
+      ],
+      "tenant_uid": "",
+      "version": "1.5.0"
     },
     "severity_id": 3,
     "severity": "Medium",
     "status": "New",
-    "status_code": "PASS",
-    "status_detail": "IAM Role AWSReservedSSM_DefaultHostManagement_eu-north-1 confines every AWS service principal in its trust policy to a specific account.",
+    "status_code": "FAIL",
+    "status_detail": "IAM Role AWSReservedSSM_DefaultHostManagement_eu-north-1 has no source account or source ARN restriction in its trust policy.",
     "status_id": 1,
     "unmapped": {
-        "related_url": "",
-        "categories": [
-            "identity-access",
-            "trust-boundaries"
-        ],
-        "depends_on": [],
-        "related_to": [
-            "iam_role_cross_service_confused_deputy_prevention"
-        ],
-        "additional_urls": [
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html#cross-service-confused-deputy-prevention",
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-sourcearn",
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-sourceaccount",
-            "https://aws.amazon.com/blogs/security/use-scalable-controls-for-aws-services-accessing-your-resources/",
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html"
-        ],
-        "notes": "Companion to iam_role_cross_service_confused_deputy_prevention, not a replacement. That check reports a service-principal trust statement carrying no restrictive condition at all, and only on roles it classifies as service roles. This check asserts the clause it leaves open: statements where a condition IS present but confines nothing, and statements no service-role check evaluates. Both can report one role.\n\nA condition confines nothing when it uses a negated operator, an *IfExists or ForAllValues operator with no Null:\"false\" guard on the same key, a wildcarded aws:SourceArn, or an ARN whose account field is empty such as an S3 bucket ARN. A role leaves the other check's population when its trust policy carries a Deny statement, an action outside the assume-role family, or a non-Service principal.\n\nAll four aws:Source* keys count as bindings. sts:ExternalId does not: AWS documents it for third-party access where the third party supplies the value, while a calling service passes source context instead.",
-        "compliance": {
-            "AWS-AI-Security-Framework-1.0": [
-                "AISF-IAM-05"
-            ]
-        },
-        "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
-        "provider_uid": "651616155755",
-        "provider": "aws"
+      "related_url": "",
+      "categories": [
+        "identity-access",
+        "trust-boundaries"
+      ],
+      "depends_on": [],
+      "related_to": [
+        "iam_role_cross_service_confused_deputy_prevention"
+      ],
+      "additional_urls": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/confused-deputy.html#cross-service-confused-deputy-prevention",
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-sourcearn",
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/reference_policies_condition-keys.html#condition-keys-sourceaccount",
+        "https://aws.amazon.com/blogs/security/use-scalable-controls-for-aws-services-accessing-your-resources/",
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html"
+      ],
+      "notes": "Companion to iam_role_cross_service_confused_deputy_prevention, not a replacement. That check reports a service-principal trust statement carrying no restrictive condition at all, and only on roles it classifies as service roles. This check asserts the clause it leaves open: statements where a condition IS present but confines nothing, and statements no service-role check evaluates. Both can report one role.\n\nA condition confines nothing when it uses a negated operator, an *IfExists or ForAllValues operator with no Null:\"false\" guard on the same key, a wildcarded aws:SourceArn, or an ARN whose account field is empty such as an S3 bucket ARN. A role leaves the other check's population when its trust policy carries a Deny statement, an action outside the assume-role family, or a non-Service principal.\n\nAll four aws:Source* keys count as bindings. sts:ExternalId does not: AWS documents it for third-party access where the third party supplies the value, while a calling service passes source context instead.",
+      "compliance": {
+        "AWS-AI-Security-Framework-1.0": [
+          "AISF-IAM-05"
+        ]
+      },
+      "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
+      "provider_uid": "651616155755",
+      "provider": "aws"
     },
     "activity_name": "Create",
     "activity_id": 1,
     "finding_info": {
-        "analytic": {
-            "category": "iam",
-            "name": "IAM role trust policy confines AWS service principals to a specific source account",
-            "type": "Rule",
-            "type_id": 1,
-            "uid": "iam_role_service_trust_restricts_source_to_account"
-        },
-        "created_time": 1796913892,
-        "created_time_dt": "2026-12-10T14:44:52.480470",
-        "desc": "Trust-policy statements letting an **AWS service principal** call `sts:AssumeRole` confine the request source to one account -- via `aws:SourceAccount`, an account-bearing `aws:SourceArn`, or an organization-scoped source. Scope: statements whose condition binds no account, and trust policies that are not a plain service role. Unconditional service roles go to the related check.",
-        "title": "IAM role trust policy confines AWS service principals to a specific source account",
-        "types": [
-            "Software and Configuration Checks/AWS Security Best Practices",
-            "TTPs/Privilege Escalation"
-        ],
-        "uid": "prowler-aws-iam_role_service_trust_restricts_source_to_account-651616155755-eu-west-3-AWSReservedSSM_DefaultHostManagement_eu-north-1"
+      "analytic": {
+        "category": "iam",
+        "name": "IAM role trust policy confines AWS service principals to a specific source account",
+        "type": "Rule",
+        "type_id": 1,
+        "uid": "iam_role_service_trust_restricts_source_to_account"
+      },
+      "created_time": 1796913892,
+      "created_time_dt": "2026-12-10T14:44:52.480470",
+      "desc": "Trust-policy statements letting an **AWS service principal** call `sts:AssumeRole` confine the request source to one account -- via `aws:SourceAccount`, an account-bearing `aws:SourceArn`, or an organization-scoped source. Scope: statements whose condition binds no account, and trust policies that are not a plain service role. Unconditional service roles go to the related check.",
+      "title": "IAM role trust policy confines AWS service principals to a specific source account",
+      "types": [
+        "Software and Configuration Checks/AWS Security Best Practices",
+        "TTPs/Privilege Escalation"
+      ],
+      "uid": "prowler-aws-iam_role_service_trust_restricts_source_to_account-651616155755-eu-west-3-AWSReservedSSM_DefaultHostManagement_eu-north-1"
     },
     "resources": [
-        {
-            "cloud_partition": "aws",
-            "region": "eu-west-3",
-            "data": {
-                "details": "",
-                "metadata": {
-                    "name": "AWSReservedSSM_DefaultHostManagement_eu-north-1",
-                    "arn": "arn:aws:iam::651616155755:role/aws-reserved/ssm.amazonaws.com/AWSReservedSSM_DefaultHostManagement_eu-north-1",
-                    "assume_role_policy": {
-                        "Version": "2012-10-17",
-                        "Statement": [
-                            {
-                                "Effect": "Allow",
-                                "Principal": {
-                                    "Service": "ssm.amazonaws.com"
-                                },
-                                "Action": "sts:AssumeRole",
-                                "Condition": {
-                                    "StringEquals": {
-                                        "aws:sourceaccount": "651616155755"
-                                    },
-                                    "ArnLike": {
-                                        "aws:sourcearn": "arn:aws:ec2:eu-north-1:651616155755:instance/*"
-                                    }
-                                }
-                            }
-                        ]
-                    },
-                    "is_service_role": true,
-                    "attached_policies": [
-                        {
-                            "PolicyName": "AmazonSSMManagedEC2InstanceDefaultPolicy",
-                            "PolicyArn": "arn:aws:iam::aws:policy/AmazonSSMManagedEC2InstanceDefaultPolicy"
-                        }
-                    ],
-                    "inline_policies": [],
-                    "permissions_boundary": null,
-                    "tags": []
-                }
-            },
-            "group": {
-                "name": "iam"
-            },
-            "labels": [],
+      {
+        "cloud_partition": "aws",
+        "region": "eu-west-3",
+        "data": {
+          "details": "",
+          "metadata": {
             "name": "AWSReservedSSM_DefaultHostManagement_eu-north-1",
-            "type": "AwsIamRole",
-            "uid": "arn:aws:iam::651616155755:role/aws-reserved/ssm.amazonaws.com/AWSReservedSSM_DefaultHostManagement_eu-north-1"
-        }
+            "arn": "arn:aws:iam::651616155755:role/aws-reserved/ssm.amazonaws.com/AWSReservedSSM_DefaultHostManagement_eu-north-1",
+            "assume_role_policy": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Principal": {
+                    "Service": "ssm.amazonaws.com"
+                  },
+                  "Action": "sts:AssumeRole"
+                }
+              ]
+            },
+            "is_service_role": true,
+            "attached_policies": [
+              {
+                "PolicyName": "AmazonSSMManagedEC2InstanceDefaultPolicy",
+                "PolicyArn": "arn:aws:iam::aws:policy/AmazonSSMManagedEC2InstanceDefaultPolicy"
+              }
+            ],
+            "inline_policies": [],
+            "permissions_boundary": null,
+            "tags": []
+          }
+        },
+        "group": {
+          "name": "iam"
+        },
+        "labels": [],
+        "name": "AWSReservedSSM_DefaultHostManagement_eu-north-1",
+        "type": "AwsIamRole",
+        "uid": "arn:aws:iam::651616155755:role/aws-reserved/ssm.amazonaws.com/AWSReservedSSM_DefaultHostManagement_eu-north-1"
+      }
     ],
     "category_name": "Findings",
     "category_uid": 2,
     "class_name": "Detection Finding",
     "class_uid": 2004,
     "cloud": {
-        "account": {
-            "name": "",
-            "type": "AWS Account",
-            "type_id": 10,
-            "uid": "651616155755",
-            "labels": []
-        },
-        "org": {
-            "name": "",
-            "ou_uid": "",
-            "ou_name": "",
-            "uid": ""
-        },
-        "provider": "aws",
-        "region": "eu-west-3"
+      "account": {
+        "name": "",
+        "type": "AWS Account",
+        "type_id": 10,
+        "uid": "651616155755",
+        "labels": []
+      },
+      "org": {
+        "name": "",
+        "ou_uid": "",
+        "ou_name": "",
+        "uid": ""
+      },
+      "provider": "aws",
+      "region": "eu-west-3"
     },
     "remediation": {
-        "desc": "Bind every service-principal trust statement to an account with `aws:SourceAccount`, or with an `aws:SourceArn` whose account field holds the account ID. AWS documents `aws:SourceArn`, `aws:SourceAccount`, `aws:SourceOrgID` and `aws:SourceOrgPaths` as alternatives, so any one of them satisfies this check -- except an ARN with no account field, which needs `aws:SourceAccount` alongside it.",
-        "references": [
-            "https://hub.prowler.com/check/iam_role_service_trust_restricts_source_to_account"
-        ]
+      "desc": "Bind every service-principal trust statement to an account with `aws:SourceAccount`, or with an `aws:SourceArn` whose account field holds the account ID. AWS documents `aws:SourceArn`, `aws:SourceAccount`, `aws:SourceOrgID` and `aws:SourceOrgPaths` as alternatives, so any one of them satisfies this check -- except an ARN with no account field, which needs `aws:SourceAccount` alongside it.",
+      "references": [
+        "https://hub.prowler.com/check/iam_role_service_trust_restricts_source_to_account"
+      ]
     },
     "risk_details": "A condition can look protective while binding nothing: a `*IfExists` operator is skipped when the calling service omits the key, a negated operator never matches, and an `aws:SourceArn` that is wildcarded or carries no account field (an S3 bucket ARN) names no account. Any account can then steer the service into assuming the role -- a **cross-service confused deputy** path to its permissions.",
     "time": 1796913892,
     "time_dt": "2026-12-10T14:44:52.480470",
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
-},{
+  },{
     "message": "Root credentials management is not enabled.",
     "metadata": {
         "event_code": "iam_root_credentials_management_enabled",
@@ -25799,375 +25530,375 @@
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
 },{
-    "message": "User auditeur-pfm does not have access keys older than 90 days.",
+    "message": "User auditeur-pfm has an active access key older than 90 days.",
     "metadata": {
-        "event_code": "iam_rotate_access_key_90_days",
-        "product": {
-            "name": "Prowler",
-            "uid": "prowler",
-            "vendor_name": "Prowler",
-            "version": "5.54.0"
-        },
-        "profiles": [
-            "cloud",
-            "datetime"
-        ],
-        "tenant_uid": "",
-        "version": "1.5.0"
+      "event_code": "iam_rotate_access_key_90_days",
+      "product": {
+        "name": "Prowler",
+        "uid": "prowler",
+        "vendor_name": "Prowler",
+        "version": "5.54.0"
+      },
+      "profiles": [
+        "cloud",
+        "datetime"
+      ],
+      "tenant_uid": "",
+      "version": "1.5.0"
     },
     "severity_id": 3,
     "severity": "Medium",
     "status": "New",
-    "status_code": "PASS",
-    "status_detail": "User auditeur-pfm does not have access keys older than 90 days.",
+    "status_code": "FAIL",
+    "status_detail": "User auditeur-pfm has an active access key older than 90 days.",
     "status_id": 1,
     "unmapped": {
-        "related_url": "",
-        "categories": [
-            "secrets"
+      "related_url": "",
+      "categories": [
+        "secrets"
+      ],
+      "depends_on": [],
+      "related_to": [],
+      "additional_urls": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html",
+        "https://www.trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/aws/IAM/access-keys-rotated-90-days.html"
+      ],
+      "notes": "",
+      "compliance": {
+        "AWS-AI-Security-Framework-1.0": [
+          "AISF-IAM-03"
         ],
-        "depends_on": [],
-        "related_to": [],
-        "additional_urls": [
-            "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_getting-report.html",
-            "https://www.trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/aws/IAM/access-keys-rotated-90-days.html"
+        "AWS-Foundational-Security-Best-Practices": [
+          "IAM.3"
         ],
-        "notes": "",
-        "compliance": {
-            "AWS-AI-Security-Framework-1.0": [
-                "AISF-IAM-03"
-            ],
-            "AWS-Foundational-Security-Best-Practices": [
-                "IAM.3"
-            ],
-            "AWS-Foundational-Technical-Review": [
-                "IAM-002",
-                "IAM-0012"
-            ],
-            "AWS-Well-Architected-Framework-Security-Pillar": [
-                "SEC02-BP02",
-                "SEC02-BP05"
-            ],
-            "C5-2025": [
-                "IAM-10.01B",
-                "CRY-03.01B",
-                "CRY-09.02B"
-            ],
-            "CCC-v2025.10": [
-                "CCC.IAM.CN06.AR01"
-            ],
-            "CISA": [
-                "your-systems-3"
-            ],
-            "CIS-1.4": [
-                "1.14"
-            ],
-            "CIS-1.5": [
-                "1.14"
-            ],
-            "CIS-2.0": [
-                "1.14"
-            ],
-            "CIS-3.0": [
-                "1.14"
-            ],
-            "CIS-4.0.1": [
-                "1.14"
-            ],
-            "CIS-5.0": [
-                "1.13"
-            ],
-            "CIS-6.0": [
-                "2.13"
-            ],
-            "CIS-7.0": [
-                "2.12"
-            ],
-            "ENS-RD2022": [
-                "op.acc.6.aws.iam.2",
-                "op.acc.6.aws.iam.3"
-            ],
-            "FedRAMP-Low-Revision-4": [
-                "ac-2"
-            ],
-            "FedRamp-Moderate-Revision-4": [
-                "ac-2-1",
-                "ac-2-f",
-                "ac-2-j"
-            ],
-            "FFIEC": [
-                "d3-pc-am-b-6"
-            ],
-            "GDPR": [
-                "article_25"
-            ],
-            "GxP-21-CFR-Part-11": [
-                "11.10-d",
-                "11.10-g",
-                "11.200",
-                "11.300-b"
-            ],
-            "HIPAA": [
-                "164_308_a_3_ii_c",
-                "164_308_a_4_ii_c",
-                "164_308_a_5_ii_d"
-            ],
-            "ISO27001-2013": [
-                "A.9.2.L",
-                "A.9.3.I",
-                "A.9.4.L"
-            ],
-            "ISO27001-2022": [
-                "A.5.15"
-            ],
-            "KISA-ISMS-P-2023": [
-                "2.7.2",
-                "2.10.2"
-            ],
-            "KISA-ISMS-P-2023-korean": [
-                "2.7.2",
-                "2.10.2"
-            ],
-            "MITRE-ATTACK": [
-                "T1078",
-                "T1550",
-                "T1110"
-            ],
-            "NIS2": [
-                "1.1.1.d",
-                "1.1.2",
-                "2.1.4",
-                "2.3.1",
-                "3.1.3",
-                "6.2.4",
-                "9.2.c",
-                "9.2.c.xii",
-                "11.6.2.c"
-            ],
-            "NIST-800-53-Revision-4": [
-                "ac_2_1",
-                "ac_2"
-            ],
-            "NIST-800-53-Revision-5": [
-                "ac_2_1",
-                "ac_3_3",
-                "ac_3_3_a",
-                "ac_3_3_b_1",
-                "ac_3_3_b_2",
-                "ac_3_3_b_3",
-                "ac_3_3_b_4",
-                "ac_3_3_b_5",
-                "ac_3_3_c",
-                "ac_3_4",
-                "ac_3_4_a",
-                "ac_3_4_b",
-                "ac_3_4_c",
-                "ac_3_4_d",
-                "ac_3_4_e",
-                "ac_3_8",
-                "ac_3_12_a",
-                "ac_3_13",
-                "ac_3_15_a",
-                "ac_3_15_b",
-                "ac_4_28",
-                "ac_24",
-                "cm_5_1_a",
-                "cm_6_a",
-                "cm_9_b",
-                "sc_23_3"
-            ],
-            "NIST-CSF-1.1": [
-                "ac_1"
-            ],
-            "NIST-CSF-2.0": [
-                "ac_6"
-            ],
-            "PCI-4.0": [
-                "8.3.10.1.1",
-                "8.3.5.1",
-                "8.3.7.1",
-                "8.3.9.1",
-                "8.6.3.1"
-            ],
-            "ProwlerThreatScore-1.0": [
-                "1.1.11"
-            ],
-            "SecNumCloud-3.2": [
-                "9.4"
-            ]
-        },
-        "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
-        "provider_uid": "651616155755",
-        "provider": "aws"
+        "AWS-Foundational-Technical-Review": [
+          "IAM-002",
+          "IAM-0012"
+        ],
+        "AWS-Well-Architected-Framework-Security-Pillar": [
+          "SEC02-BP02",
+          "SEC02-BP05"
+        ],
+        "C5-2025": [
+          "IAM-10.01B",
+          "CRY-03.01B",
+          "CRY-09.02B"
+        ],
+        "CCC-v2025.10": [
+          "CCC.IAM.CN06.AR01"
+        ],
+        "CISA": [
+          "your-systems-3"
+        ],
+        "CIS-1.4": [
+          "1.14"
+        ],
+        "CIS-1.5": [
+          "1.14"
+        ],
+        "CIS-2.0": [
+          "1.14"
+        ],
+        "CIS-3.0": [
+          "1.14"
+        ],
+        "CIS-4.0.1": [
+          "1.14"
+        ],
+        "CIS-5.0": [
+          "1.13"
+        ],
+        "CIS-6.0": [
+          "2.13"
+        ],
+        "CIS-7.0": [
+          "2.12"
+        ],
+        "ENS-RD2022": [
+          "op.acc.6.aws.iam.2",
+          "op.acc.6.aws.iam.3"
+        ],
+        "FedRAMP-Low-Revision-4": [
+          "ac-2"
+        ],
+        "FedRamp-Moderate-Revision-4": [
+          "ac-2-1",
+          "ac-2-f",
+          "ac-2-j"
+        ],
+        "FFIEC": [
+          "d3-pc-am-b-6"
+        ],
+        "GDPR": [
+          "article_25"
+        ],
+        "GxP-21-CFR-Part-11": [
+          "11.10-d",
+          "11.10-g",
+          "11.200",
+          "11.300-b"
+        ],
+        "HIPAA": [
+          "164_308_a_3_ii_c",
+          "164_308_a_4_ii_c",
+          "164_308_a_5_ii_d"
+        ],
+        "ISO27001-2013": [
+          "A.9.2.L",
+          "A.9.3.I",
+          "A.9.4.L"
+        ],
+        "ISO27001-2022": [
+          "A.5.15"
+        ],
+        "KISA-ISMS-P-2023": [
+          "2.7.2",
+          "2.10.2"
+        ],
+        "KISA-ISMS-P-2023-korean": [
+          "2.7.2",
+          "2.10.2"
+        ],
+        "MITRE-ATTACK": [
+          "T1078",
+          "T1550",
+          "T1110"
+        ],
+        "NIS2": [
+          "1.1.1.d",
+          "1.1.2",
+          "2.1.4",
+          "2.3.1",
+          "3.1.3",
+          "6.2.4",
+          "9.2.c",
+          "9.2.c.xii",
+          "11.6.2.c"
+        ],
+        "NIST-800-53-Revision-4": [
+          "ac_2_1",
+          "ac_2"
+        ],
+        "NIST-800-53-Revision-5": [
+          "ac_2_1",
+          "ac_3_3",
+          "ac_3_3_a",
+          "ac_3_3_b_1",
+          "ac_3_3_b_2",
+          "ac_3_3_b_3",
+          "ac_3_3_b_4",
+          "ac_3_3_b_5",
+          "ac_3_3_c",
+          "ac_3_4",
+          "ac_3_4_a",
+          "ac_3_4_b",
+          "ac_3_4_c",
+          "ac_3_4_d",
+          "ac_3_4_e",
+          "ac_3_8",
+          "ac_3_12_a",
+          "ac_3_13",
+          "ac_3_15_a",
+          "ac_3_15_b",
+          "ac_4_28",
+          "ac_24",
+          "cm_5_1_a",
+          "cm_6_a",
+          "cm_9_b",
+          "sc_23_3"
+        ],
+        "NIST-CSF-1.1": [
+          "ac_1"
+        ],
+        "NIST-CSF-2.0": [
+          "ac_6"
+        ],
+        "PCI-4.0": [
+          "8.3.10.1.1",
+          "8.3.5.1",
+          "8.3.7.1",
+          "8.3.9.1",
+          "8.6.3.1"
+        ],
+        "ProwlerThreatScore-1.0": [
+          "1.1.11"
+        ],
+        "SecNumCloud-3.2": [
+          "9.4"
+        ]
+      },
+      "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
+      "provider_uid": "651616155755",
+      "provider": "aws"
     },
     "activity_name": "Create",
     "activity_id": 1,
     "finding_info": {
-        "analytic": {
-            "category": "iam",
-            "name": "IAM user does not have active access keys older than 90 days",
-            "type": "Rule",
-            "type_id": 1,
-            "uid": "iam_rotate_access_key_90_days"
+      "analytic": {
+        "category": "iam",
+        "name": "IAM user does not have active access keys older than 90 days",
+        "type": "Rule",
+        "type_id": 1,
+        "uid": "iam_rotate_access_key_90_days"
+      },
+      "created_time": 1796913892,
+      "created_time_dt": "2026-12-10T14:44:52.480470",
+      "desc": "**IAM user access keys** are assessed via the credential report. For each active key, the `last_rotated` timestamp is compared to `90 days`; keys exceeding this age are identified. Users without keys or with only recent rotations are noted.",
+      "attacks": [
+        {
+          "tactic": {
+            "name": "Defense Evasion"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
         },
-        "created_time": 1796913892,
-        "created_time_dt": "2026-12-10T14:44:52.480470",
-        "desc": "**IAM user access keys** are assessed via the credential report. For each active key, the `last_rotated` timestamp is compared to `90 days`; keys exceeding this age are identified. Users without keys or with only recent rotations are noted.",
-        "attacks": [
-            {
-                "tactic": {
-                    "name": "Defense Evasion"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Persistence"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Privilege Escalation"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Initial Access"
-                },
-                "technique": {
-                    "name": "Valid Accounts",
-                    "src_url": "https://attack.mitre.org/techniques/T1078/",
-                    "uid": "T1078"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Defense Evasion"
-                },
-                "technique": {
-                    "name": "Use Alternate Authentication Material",
-                    "src_url": "https://attack.mitre.org/techniques/T1550/",
-                    "uid": "T1550"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Lateral Movement"
-                },
-                "technique": {
-                    "name": "Use Alternate Authentication Material",
-                    "src_url": "https://attack.mitre.org/techniques/T1550/",
-                    "uid": "T1550"
-                }
-            },
-            {
-                "tactic": {
-                    "name": "Credential Access"
-                },
-                "technique": {
-                    "name": "Brute Force",
-                    "src_url": "https://attack.mitre.org/techniques/T1110/",
-                    "uid": "T1110"
-                }
-            }
-        ],
-        "title": "IAM user does not have active access keys older than 90 days",
-        "types": [
-            "Software and Configuration Checks/AWS Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
-            "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
-        ],
-        "uid": "prowler-aws-iam_rotate_access_key_90_days-651616155755-eu-west-3-auditeur-pfm"
+        {
+          "tactic": {
+            "name": "Persistence"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Privilege Escalation"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Initial Access"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Defense Evasion"
+          },
+          "technique": {
+            "name": "Use Alternate Authentication Material",
+            "src_url": "https://attack.mitre.org/techniques/T1550/",
+            "uid": "T1550"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Lateral Movement"
+          },
+          "technique": {
+            "name": "Use Alternate Authentication Material",
+            "src_url": "https://attack.mitre.org/techniques/T1550/",
+            "uid": "T1550"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Credential Access"
+          },
+          "technique": {
+            "name": "Brute Force",
+            "src_url": "https://attack.mitre.org/techniques/T1110/",
+            "uid": "T1110"
+          }
+        }
+      ],
+      "title": "IAM user does not have active access keys older than 90 days",
+      "types": [
+        "Software and Configuration Checks/AWS Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
+      ],
+      "uid": "prowler-aws-iam_rotate_access_key_90_days-651616155755-eu-west-3-auditeur-pfm"
     },
     "resources": [
-        {
-            "cloud_partition": "aws",
-            "region": "eu-west-3",
-            "data": {
-                "details": "",
-                "metadata": {
-                    "user": "auditeur-pfm",
-                    "arn": "arn:aws:iam::651616155755:user/auditeur-pfm",
-                    "user_creation_time": "2026-12-08T16:13:28Z",
-                    "password_enabled": "false",
-                    "password_last_used": "N/A",
-                    "password_last_changed": "N/A",
-                    "password_next_rotation": "N/A",
-                    "mfa_active": "false",
-                    "access_key_1_active": "true",
-                    "access_key_1_last_rotated": "2026-12-08T16:16:51Z",
-                    "access_key_1_last_used_date": "N/A",
-                    "access_key_1_last_used_region": "N/A",
-                    "access_key_1_last_used_service": "N/A",
-                    "access_key_2_active": "false",
-                    "access_key_2_last_rotated": "N/A",
-                    "access_key_2_last_used_date": "N/A",
-                    "access_key_2_last_used_region": "N/A",
-                    "access_key_2_last_used_service": "N/A",
-                    "cert_1_active": "false",
-                    "cert_1_last_rotated": "N/A",
-                    "cert_2_active": "false",
-                    "cert_2_last_rotated": "N/A"
-                }
-            },
-            "group": {
-                "name": "iam"
-            },
-            "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
-            ],
-            "name": "auditeur-pfm",
-            "type": "AwsIamUser",
-            "uid": "arn:aws:iam::651616155755:user/auditeur-pfm"
-        }
+      {
+        "cloud_partition": "aws",
+        "region": "eu-west-3",
+        "data": {
+          "details": "",
+          "metadata": {
+            "user": "auditeur-pfm",
+            "arn": "arn:aws:iam::651616155755:user/auditeur-pfm",
+            "user_creation_time": "2026-12-08T16:13:28Z",
+            "password_enabled": "false",
+            "password_last_used": "N/A",
+            "password_last_changed": "N/A",
+            "password_next_rotation": "N/A",
+            "mfa_active": "false",
+            "access_key_1_active": "true",
+            "access_key_1_last_rotated": "2025-01-01T00:00:00Z",
+            "access_key_1_last_used_date": "N/A",
+            "access_key_1_last_used_region": "N/A",
+            "access_key_1_last_used_service": "N/A",
+            "access_key_2_active": "false",
+            "access_key_2_last_rotated": "N/A",
+            "access_key_2_last_used_date": "N/A",
+            "access_key_2_last_used_region": "N/A",
+            "access_key_2_last_used_service": "N/A",
+            "cert_1_active": "false",
+            "cert_1_last_rotated": "N/A",
+            "cert_2_active": "false",
+            "cert_2_last_rotated": "N/A"
+          }
+        },
+        "group": {
+          "name": "iam"
+        },
+        "labels": [
+          "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+        ],
+        "name": "auditeur-pfm",
+        "type": "AwsIamUser",
+        "uid": "arn:aws:iam::651616155755:user/auditeur-pfm"
+      }
     ],
     "category_name": "Findings",
     "category_uid": 2,
     "class_name": "Detection Finding",
     "class_uid": 2004,
     "cloud": {
-        "account": {
-            "name": "",
-            "type": "AWS Account",
-            "type_id": 10,
-            "uid": "651616155755",
-            "labels": []
-        },
-        "org": {
-            "name": "",
-            "ou_uid": "",
-            "ou_name": "",
-            "uid": ""
-        },
-        "provider": "aws",
-        "region": "eu-west-3"
+      "account": {
+        "name": "",
+        "type": "AWS Account",
+        "type_id": 10,
+        "uid": "651616155755",
+        "labels": []
+      },
+      "org": {
+        "name": "",
+        "ou_uid": "",
+        "ou_name": "",
+        "uid": ""
+      },
+      "provider": "aws",
+      "region": "eu-west-3"
     },
     "remediation": {
-        "desc": "Apply **least privilege** and limit static credentials:\n- Rotate active access keys at or before `90 days`\n- Prefer **IAM roles** with short-lived tokens\n- Maintain only one active key during rotation; delete the old one\n- Monitor `last_used` and remove dormant keys\n- Automate alerts and periodic reviews of key age",
-        "references": [
-            "https://hub.prowler.com/check/iam_rotate_access_key_90_days"
-        ]
+      "desc": "Apply **least privilege** and limit static credentials:\n- Rotate active access keys at or before `90 days`\n- Prefer **IAM roles** with short-lived tokens\n- Maintain only one active key during rotation; delete the old one\n- Monitor `last_used` and remove dormant keys\n- Automate alerts and periodic reviews of key age",
+      "references": [
+        "https://hub.prowler.com/check/iam_rotate_access_key_90_days"
+      ]
     },
     "risk_details": "Long-lived access keys widen the attack window. If a key is leaked in code, logs, or tooling, lack of rotation keeps it valid for abuse, enabling unauthorized API calls, data exfiltration, and tampering. This degrades **confidentiality** and **integrity** and can impact **availability** and cost through destructive or excessive operations.",
     "time": 1796913892,
     "time_dt": "2026-12-10T14:44:52.480470",
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
-},{
+  },{
     "message": "SecurityAudit policy is not attached to any role.",
     "metadata": {
         "event_code": "iam_securityaudit_role_created",
@@ -26724,7 +26455,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26734,7 +26465,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -26975,7 +26706,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26985,7 +26716,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -27785,7 +27516,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -27967,7 +27698,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -27977,7 +27708,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -28363,7 +28094,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -28373,7 +28104,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -28700,7 +28431,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -28710,7 +28441,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -29206,7 +28937,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -29724,7 +29455,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30250,7 +29981,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30394,7 +30125,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30433,4 +30164,927 @@
     "time_dt": "2026-12-10T14:44:52.480470",
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
-}]
+},{
+    "message": "User synthetic-no-mfa-user has console access but MFA is disabled.",
+    "metadata": {
+      "event_code": "iam_user_mfa_enabled_console_access",
+      "product": {
+        "name": "Prowler",
+        "uid": "prowler",
+        "vendor_name": "Prowler",
+        "version": "5.54.0"
+      },
+      "profiles": [
+        "cloud",
+        "datetime"
+      ],
+      "tenant_uid": "",
+      "version": "1.5.0"
+    },
+    "severity_id": 4,
+    "severity": "High",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "User synthetic-no-mfa-user has console access but MFA is disabled.",
+    "status_id": 1,
+    "unmapped": {
+      "related_url": "",
+      "categories": [
+        "identity-access"
+      ],
+      "depends_on": [],
+      "related_to": [],
+      "additional_urls": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_mfa_enable_virtual.html",
+        "https://www.trendmicro.com/trendaivisiononecloudriskmanagement/knowledge-base/aws/IAM/iam-user-multi-factor-authentication-enabled.html"
+      ],
+      "notes": "",
+      "compliance": {
+        "ASD-Essential-Eight-Nov 2023": [
+          "E8-3.1"
+        ],
+        "AWS-AI-Security-Framework-1.0": [
+          "AISF-IAM-01"
+        ],
+        "AWS-Audit-Manager-Control-Tower-Guardrails": [
+          "3.0.1",
+          "3.0.2",
+          "3.0.3"
+        ],
+        "AWS-Foundational-Security-Best-Practices": [
+          "IAM.5",
+          "IAM.19"
+        ],
+        "AWS-Foundational-Technical-Review": [
+          "IAM-001",
+          "IAM-0012"
+        ],
+        "AWS-Well-Architected-Framework-Security-Pillar": [
+          "SEC02-BP01"
+        ],
+        "C5-2025": [
+          "OPS-05.02AC",
+          "OPS-16.01B",
+          "IAM-04.06B",
+          "IAM-06.09B",
+          "IAM-08.02B",
+          "IAM-08.05B",
+          "IAM-09.02B",
+          "IAM-09.01AC",
+          "IAM-10.01B",
+          "PSS-05.01B",
+          "PSS-07.01B",
+          "PSS-07.02B"
+        ],
+        "CCC-v2025.10": [
+          "CCC.Core.CN03.AR01",
+          "CCC.Core.CN03.AR03",
+          "CCC.Core.CN05.AR02",
+          "CCC.Core.CN05.AR06"
+        ],
+        "CISA": [
+          "your-systems-3",
+          "your-surroundings-2",
+          "booting-up-thing-to-do-first-2"
+        ],
+        "CIS-1.4": [
+          "1.10"
+        ],
+        "CIS-1.5": [
+          "1.10"
+        ],
+        "CIS-2.0": [
+          "1.10"
+        ],
+        "CIS-3.0": [
+          "1.10"
+        ],
+        "CIS-4.0.1": [
+          "1.10"
+        ],
+        "CIS-5.0": [
+          "1.9"
+        ],
+        "CIS-6.0": [
+          "2.9"
+        ],
+        "CIS-7.0": [
+          "2.10"
+        ],
+        "ENS-RD2022": [
+          "op.acc.6.r2.aws.iam.1",
+          "op.acc.6.r4.aws.iam.1",
+          "op.acc.6.r8.aws.iam.1"
+        ],
+        "FedRAMP-Low-Revision-4": [
+          "ac-2",
+          "ia-2"
+        ],
+        "FedRamp-Moderate-Revision-4": [
+          "ac-2-1",
+          "ac-2-f",
+          "ac-2-j",
+          "ia-2-1-2",
+          "ia-2-1"
+        ],
+        "FFIEC": [
+          "d3-pc-am-b-15",
+          "d3-pc-am-b-6"
+        ],
+        "GDPR": [
+          "article_25"
+        ],
+        "GxP-21-CFR-Part-11": [
+          "11.10-d",
+          "11.10-g",
+          "11.200"
+        ],
+        "HIPAA": [
+          "164_308_a_3_ii_a",
+          "164_312_a_1",
+          "164_312_d"
+        ],
+        "ISO27001-2013": [
+          "A.9.2.J",
+          "A.9.3.H",
+          "A.9.4.J"
+        ],
+        "ISO27001-2022": [
+          "A.5.15",
+          "A.5.17",
+          "A.8.5"
+        ],
+        "KISA-ISMS-P-2023": [
+          "2.5.3",
+          "2.10.2"
+        ],
+        "KISA-ISMS-P-2023-korean": [
+          "2.5.3",
+          "2.10.2"
+        ],
+        "MITRE-ATTACK": [
+          "T1078",
+          "T1098",
+          "T1556",
+          "T1550",
+          "T1110",
+          "T1040",
+          "T1538"
+        ],
+        "NIS2": [
+          "11.1.2.c",
+          "11.3.2.a",
+          "11.4.2.c",
+          "11.6.1",
+          "11.7.2"
+        ],
+        "NIST-800-171-Revision-2": [
+          "3_1_1",
+          "3_1_2",
+          "3_1_14",
+          "3_5_2",
+          "3_5_3"
+        ],
+        "NIST-800-53-Revision-4": [
+          "ia_2_1",
+          "ia_2_2",
+          "ia_2_11"
+        ],
+        "NIST-800-53-Revision-5": [
+          "ac_2_1",
+          "ac_3_2",
+          "ac_3_3",
+          "ac_3_3_a",
+          "ac_3_3_b_1",
+          "ac_3_3_b_2",
+          "ac_3_3_b_3",
+          "ac_3_3_b_4",
+          "ac_3_3_b_5",
+          "ac_3_3_c",
+          "ac_3_4",
+          "ac_3_4_a",
+          "ac_3_4_b",
+          "ac_3_4_c",
+          "ac_3_4_d",
+          "ac_3_4_e",
+          "ac_3_8",
+          "ac_3_12_a",
+          "ac_3_13",
+          "ac_3_15_a",
+          "ac_3_15_b",
+          "ac_4_28",
+          "ac_7_4",
+          "ac_7_4_a",
+          "ac_24",
+          "cm_5_1_a",
+          "cm_6_a",
+          "cm_9_b",
+          "ia_2_1",
+          "ia_2_2",
+          "ia_2_6",
+          "ia_2_6_a",
+          "ia_2_8",
+          "sc_23_3"
+        ],
+        "NIST-CSF-1.1": [
+          "ac_3",
+          "ac_7"
+        ],
+        "NIST-CSF-2.0": [
+          "ac_7"
+        ],
+        "PCI-3.2.1": [
+          "8.3",
+          "8.3.1",
+          "8.3.1.a",
+          "8.3.2",
+          "8.3.2.a",
+          "8.6",
+          "8.6.c"
+        ],
+        "PCI-4.0": [
+          "8.4.1.1",
+          "8.4.1.2",
+          "8.4.2.1",
+          "8.4.2.2",
+          "8.4.3.1",
+          "8.4.3.2"
+        ],
+        "ProwlerThreatScore-1.0": [
+          "1.1.3"
+        ],
+        "SecNumCloud-3.2": [
+          "9.5"
+        ]
+      },
+      "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
+      "provider_uid": "000000000000",
+      "provider": "aws"
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+      "analytic": {
+        "category": "iam",
+        "name": "IAM user has MFA enabled for console access or no console password is set",
+        "type": "Rule",
+        "type_id": 1,
+        "uid": "iam_user_mfa_enabled_console_access"
+      },
+      "created_time": 1796913892,
+      "created_time_dt": "2026-12-10T14:44:52.480470",
+      "desc": "**IAM users** that have a console password are expected to have **multi-factor authentication** enabled. The evaluation identifies users who can sign in to the AWS Management Console but do not have an active MFA device associated.",
+      "attacks": [
+        {
+          "tactic": {
+            "name": "Defense Evasion"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Persistence"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Privilege Escalation"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Initial Access"
+          },
+          "technique": {
+            "name": "Valid Accounts",
+            "src_url": "https://attack.mitre.org/techniques/T1078/",
+            "uid": "T1078"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Persistence"
+          },
+          "technique": {
+            "name": "Account Manipulation",
+            "src_url": "https://attack.mitre.org/techniques/T1098/",
+            "uid": "T1098"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Credential Access"
+          },
+          "technique": {
+            "name": "Modify Authentication Process",
+            "src_url": "https://attack.mitre.org/techniques/T1556/",
+            "uid": "T1556"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Defense Evasion"
+          },
+          "technique": {
+            "name": "Modify Authentication Process",
+            "src_url": "https://attack.mitre.org/techniques/T1556/",
+            "uid": "T1556"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Persistence"
+          },
+          "technique": {
+            "name": "Modify Authentication Process",
+            "src_url": "https://attack.mitre.org/techniques/T1556/",
+            "uid": "T1556"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Defense Evasion"
+          },
+          "technique": {
+            "name": "Use Alternate Authentication Material",
+            "src_url": "https://attack.mitre.org/techniques/T1550/",
+            "uid": "T1550"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Lateral Movement"
+          },
+          "technique": {
+            "name": "Use Alternate Authentication Material",
+            "src_url": "https://attack.mitre.org/techniques/T1550/",
+            "uid": "T1550"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Credential Access"
+          },
+          "technique": {
+            "name": "Brute Force",
+            "src_url": "https://attack.mitre.org/techniques/T1110/",
+            "uid": "T1110"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Credential Access"
+          },
+          "technique": {
+            "name": "Network Sniffing",
+            "src_url": "https://attack.mitre.org/techniques/T1040/",
+            "uid": "T1040"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Discovery"
+          },
+          "technique": {
+            "name": "Network Sniffing",
+            "src_url": "https://attack.mitre.org/techniques/T1040/",
+            "uid": "T1040"
+          }
+        },
+        {
+          "tactic": {
+            "name": "Discovery"
+          },
+          "technique": {
+            "name": "Cloud Service Dashboard",
+            "src_url": "https://attack.mitre.org/techniques/T1538/",
+            "uid": "T1538"
+          }
+        }
+      ],
+      "title": "IAM user has MFA enabled for console access or no console password is set",
+      "types": [
+        "Software and Configuration Checks/AWS Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark",
+        "TTPs/Initial Access",
+        "TTPs/Credential Access"
+      ],
+      "uid": "synthetic-iam_user_mfa_enabled_console_access-synthetic-no-mfa-user"
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "region": "us-east-1",
+        "data": {
+          "details": "Synthetic local test finding; console access is enabled without MFA.",
+          "metadata": {
+            "user": "synthetic-no-mfa-user",
+            "arn": "arn:aws:iam::000000000000:user/synthetic-no-mfa-user",
+            "user_creation_time": "2026-12-08T16:13:28Z",
+            "password_enabled": "true",
+            "password_last_used": "2026-12-09T12:00:00Z",
+            "password_last_changed": "N/A",
+            "password_next_rotation": "N/A",
+            "mfa_active": "false",
+            "access_key_1_active": "true",
+            "access_key_1_last_rotated": "2026-12-08T16:16:51Z",
+            "access_key_1_last_used_date": "N/A",
+            "access_key_1_last_used_region": "N/A",
+            "access_key_1_last_used_service": "N/A",
+            "access_key_2_active": "false",
+            "access_key_2_last_rotated": "N/A",
+            "access_key_2_last_used_date": "N/A",
+            "access_key_2_last_used_region": "N/A",
+            "access_key_2_last_used_service": "N/A",
+            "cert_1_active": "false",
+            "cert_1_last_rotated": "N/A",
+            "cert_2_active": "false",
+            "cert_2_last_rotated": "N/A",
+            "name": "synthetic-no-mfa-user",
+            "tags": []
+          }
+        },
+        "group": {
+          "name": "iam"
+        },
+        "labels": [],
+        "name": "synthetic-no-mfa-user",
+        "type": "AwsIamUser",
+        "uid": "arn:aws:iam::000000000000:user/synthetic-no-mfa-user"
+      }
+    ],
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Detection Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "account": {
+        "name": "",
+        "type": "AWS Account",
+        "type_id": 10,
+        "uid": "000000000000",
+        "labels": []
+      },
+      "org": {
+        "name": "",
+        "ou_uid": "",
+        "ou_name": "",
+        "uid": ""
+      },
+      "provider": "aws",
+      "region": "us-east-1"
+    },
+    "remediation": {
+      "desc": "Enforce **MFA** for all console-capable IAM users; prefer **phishing-resistant** authenticators (FIDO2/security keys) and register backups. Remove console passwords for users that don't need them and favor **federation/SSO**. Apply least privilege and require MFA for sensitive actions to prevent unauthorized changes.",
+      "references": [
+        "https://hub.prowler.com/check/iam_user_mfa_enabled_console_access"
+      ]
+    },
+    "risk_details": "Without **MFA**, a stolen or brute-forced password grants full interactive access. Attackers can: - Change policies or keys - Exfiltrate data - Create backdoor users - Disable logging. This enables account takeover, threatens confidentiality and integrity, and can disrupt availability.",
+    "time": 1796913892,
+    "time_dt": "2026-12-10T14:44:52.480470",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create"
+  },{
+    "message": "IAM Role synthetic-admin-role has AdministratorAccess policy attached.",
+    "metadata": {
+      "event_code": "iam_role_administratoraccess_policy",
+      "product": {
+        "name": "Prowler",
+        "uid": "prowler",
+        "vendor_name": "Prowler",
+        "version": "5.54.0"
+      },
+      "profiles": [
+        "cloud",
+        "datetime"
+      ],
+      "tenant_uid": "",
+      "version": "1.5.0"
+    },
+    "severity_id": 5,
+    "severity": "Critical",
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "IAM Role synthetic-admin-role has AdministratorAccess policy attached.",
+    "status_id": 1,
+    "unmapped": {
+      "related_url": "",
+      "categories": [
+        "identity-access"
+      ],
+      "depends_on": [],
+      "related_to": [],
+      "additional_urls": [
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_job-functions.html#jf_administrator",
+        "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege"
+      ],
+      "notes": "CAF Security Epic: IAM",
+      "compliance": {
+        "AWS-AI-Security-Framework-1.0": [
+          "AISF-IAM-02"
+        ],
+        "AWS-Foundational-Technical-Review": [
+          "IAM-0012"
+        ],
+        "C5-2025": [
+          "OIS-02.01B",
+          "OIS-04.03B",
+          "SP-01.04B",
+          "HR-01.01B",
+          "HR-04.01B",
+          "IAM-01.01B",
+          "IAM-01.04B",
+          "IAM-03.01B",
+          "IAM-06.01B",
+          "IAM-10.01B"
+        ],
+        "CCC-v2025.10": [
+          "CCC.Core.CN05.AR01",
+          "CCC.Core.CN05.AR02",
+          "CCC.Vector.CN02.AR01"
+        ],
+        "KISA-ISMS-P-2023": [
+          "2.5.1",
+          "2.5.5",
+          "2.5.6",
+          "2.10.2"
+        ],
+        "KISA-ISMS-P-2023-korean": [
+          "2.5.1",
+          "2.5.5",
+          "2.5.6",
+          "2.10.2"
+        ],
+        "NIS2": [
+          "1.2.1",
+          "11.3.1"
+        ],
+        "NIST-CSF-2.0": [
+          "rr_1",
+          "rr_2",
+          "po_1",
+          "ac_1",
+          "ac_4"
+        ],
+        "SecNumCloud-3.2": [
+          "9.3"
+        ]
+      },
+      "scan_id": "01a2606a-0c80-710a-9d4c-a5fdb8139901",
+      "provider_uid": "000000000000",
+      "provider": "aws"
+    },
+    "activity_name": "Create",
+    "activity_id": 1,
+    "finding_info": {
+      "analytic": {
+        "category": "iam",
+        "name": "IAM role does not have AdministratorAccess policy attached",
+        "type": "Rule",
+        "type_id": 1,
+        "uid": "iam_role_administratoraccess_policy"
+      },
+      "created_time": 1796913892,
+      "created_time_dt": "2026-12-10T14:44:52.480470",
+      "desc": "**IAM roles** (excluding service roles) are evaluated for attachment of the AWS-managed `AdministratorAccess` policy.\n\nAttachment indicates the role holds unrestricted permissions across services and resources.",
+      "title": "IAM role does not have AdministratorAccess policy attached",
+      "types": [
+        "Software and Configuration Checks/AWS Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/AWS Foundational Security Best Practices",
+        "Software and Configuration Checks/Industry and Regulatory Standards/CIS AWS Foundations Benchmark"
+      ],
+      "uid": "synthetic-iam_role_administratoraccess_policy-synthetic-admin-role"
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "region": "us-east-1",
+        "data": {
+          "details": "",
+          "metadata": {
+            "name": "synthetic-admin-role",
+            "arn": "arn:aws:iam::000000000000:role/synthetic-admin-role",
+            "assume_role_policy": {
+              "Version": "2012-10-17",
+              "Statement": [
+                {
+                  "Effect": "Allow",
+                  "Principal": {
+                    "AWS": "arn:aws:iam::000000000000:root"
+                  },
+                  "Action": "sts:AssumeRole",
+                  "Condition": {
+                    "StringEquals": {
+                      "aws:CalledViaLast": "aws-role-management.amazonaws.com"
+                    }
+                  }
+                }
+              ]
+            },
+            "is_service_role": false,
+            "attached_policies": [
+              {
+                "PolicyName": "AWSManagedAccountManagementAccess",
+                "PolicyArn": "arn:aws:iam::aws:policy/AWSManagedAccountManagementAccess"
+              },
+              {
+                "PolicyName": "AdministratorAccess",
+                "PolicyArn": "arn:aws:iam::aws:policy/AdministratorAccess"
+              }
+            ],
+            "inline_policies": [],
+            "permissions_boundary": null,
+            "tags": []
+          }
+        },
+        "group": {
+          "name": "iam"
+        },
+        "labels": [],
+        "name": "synthetic-admin-role",
+        "type": "AwsIamRole",
+        "uid": "arn:aws:iam::000000000000:role/synthetic-admin-role"
+      }
+    ],
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Detection Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "account": {
+        "name": "",
+        "type": "AWS Account",
+        "type_id": 10,
+        "uid": "000000000000",
+        "labels": []
+      },
+      "org": {
+        "name": "",
+        "ou_uid": "",
+        "ou_name": "",
+        "uid": ""
+      },
+      "provider": "aws",
+      "region": "us-east-1"
+    },
+    "remediation": {
+      "desc": "Apply **least privilege**: avoid attaching `AdministratorAccess` to roles. Grant only task-scoped permissions with custom policies and enforce **separation of duties**.\n\nUse **permissions boundaries**, **SCPs**, and policy conditions to constrain power. Require MFA for break-glass admins, time-bound elevation with approval, and refine access using **Access Analyzer**.",
+      "references": [
+        "https://hub.prowler.com/check/iam_role_administratoraccess_policy"
+      ]
+    },
+    "risk_details": "Granting full administrative permissions on a role undermines confidentiality, integrity, and availability. If the role is assumed or its credentials are stolen, an attacker can read sensitive data, change policies, disable auditing, delete resources and backups, and create new privileged identities, enabling swift account takeover.",
+    "time": 1796913892,
+    "time_dt": "2026-12-10T14:44:52.480470",
+    "type_uid": 200401,
+    "type_name": "Detection Finding: Create"
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-s3-public-access",
+      "check_id": "fixture_s3_public_access",
+      "title": "S3 bucket public access is blocked",
+      "desc": "The S3 bucket is publicly accessible; block public access is disabled."
+    },
+    "message": "The S3 bucket is publicly accessible; block public access is disabled.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "public_access_enabled": true,
+          "block_public_access": false,
+          "encryption_enabled": true,
+          "environment": "production"
+        },
+        "group": {
+          "name": "s3"
+        },
+        "name": "fixture-private-bucket",
+        "region": "eu-west-1",
+        "type": "AwsS3Bucket",
+        "uid": "arn:aws:s3:::fixture-private-bucket"
+      }
+    ],
+    "risk_details": "The S3 bucket is publicly accessible; block public access is disabled.",
+    "severity": "High",
+    "severity_id": 3,
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "The S3 bucket is publicly accessible; block public access is disabled.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-ec2-ssh-ingress",
+      "check_id": "fixture_ec2_ssh_ingress",
+      "title": "Security group restricts SSH ingress",
+      "desc": "Security group allows public access to SSH port 22 from 0.0.0.0/0."
+    },
+    "message": "Security group allows public access to SSH port 22 from 0.0.0.0/0.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "public_access_enabled": true,
+          "ingress_rules": [
+            {
+              "protocol": "tcp",
+              "from_port": 22,
+              "to_port": 22,
+              "cidr": "0.0.0.0/0"
+            }
+          ]
+        },
+        "group": {
+          "name": "ec2"
+        },
+        "name": "fixture-ssh-security-group",
+        "region": "eu-west-1",
+        "type": "AwsEc2SecurityGroup",
+        "uid": "sg-fixture-ssh-001"
+      }
+    ],
+    "risk_details": "Security group allows public access to SSH port 22 from 0.0.0.0/0.",
+    "severity": "High",
+    "severity_id": 3,
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Security group allows public access to SSH port 22 from 0.0.0.0/0.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-iam-mfa",
+      "check_id": "fixture_iam_user_mfa",
+      "title": "IAM user has MFA enabled for console access",
+      "desc": "MFA is disabled for this IAM user with console access."
+    },
+    "message": "MFA is disabled for this IAM user with console access.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "mfa_enabled": false,
+          "console_access": true
+        },
+        "group": {
+          "name": "iam"
+        },
+        "name": "fixture-operator",
+        "region": "eu-west-1",
+        "type": "AwsIamUser",
+        "uid": "arn:aws:iam::000000000000:user/fixture-operator"
+      }
+    ],
+    "risk_details": "MFA is disabled for this IAM user with console access.",
+    "severity": "High",
+    "severity_id": 3,
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "MFA is disabled for this IAM user with console access.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-ec2-cve",
+      "check_id": "fixture_ec2_package_cve",
+      "title": "Synthetic software finding CVE-2099-00001",
+      "desc": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used."
+    },
+    "message": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "package": {
+            "name": "test-library",
+            "version": "1.2.3"
+          },
+          "environment": "test",
+          "fixture_only": true
+        },
+        "group": {
+          "name": "ec2"
+        },
+        "name": "fixture-vulnerable-app",
+        "region": "eu-west-1",
+        "type": "AwsEc2Instance",
+        "uid": "i-fixture-vulnerable-app-001"
+      }
+    ],
+    "risk_details": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "severity": "High",
+    "severity_id": 3,
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  }]

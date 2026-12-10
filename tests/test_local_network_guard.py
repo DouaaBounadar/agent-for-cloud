@@ -68,14 +68,26 @@ class LocalNetworkGuardTests(unittest.TestCase):
                 self.assertEqual(report["mode"], "local")
                 self.assertEqual(report["estimated_cost_dh"], 0)
 
+                db_path = Path(temporary_directory) / "history.sqlite3"
+                first_run = run_pipeline(
+                    baseline_path=baseline_path,
+                    current_path=current_path,
+                    db_path=db_path,
+                )
+                self.assertIsNone(first_run["history"]["comparison"])
                 results = run_pipeline(
                     baseline_path=baseline_path,
                     current_path=current_path,
+                    db_path=db_path,
                 )
 
         self.assertEqual(results["diff_summary"]["modified_count"], 1)
         self.assertEqual(results["report"]["mode"], "local")
         self.assertEqual(results["report"]["estimated_cost_dh"], 0)
+        self.assertEqual(
+            results["history"]["comparison"]["diff_summary"]["total_changes"],
+            0,
+        )
 
 
 if __name__ == "__main__":

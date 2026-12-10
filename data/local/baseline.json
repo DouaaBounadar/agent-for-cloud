@@ -21940,7 +21940,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -21950,7 +21950,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/ViewOnlyAccess",
             "type": "AwsIamUser",
@@ -22266,7 +22266,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -22276,7 +22276,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/AmazonRDSReadOnlyAccess",
             "type": "AwsIamUser",
@@ -22592,7 +22592,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -22602,7 +22602,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/SecurityAudit",
             "type": "AwsIamUser",
@@ -26128,7 +26128,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -26724,7 +26724,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26734,7 +26734,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -26975,7 +26975,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26985,7 +26985,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -27785,7 +27785,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -27967,7 +27967,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -27977,7 +27977,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -28363,7 +28363,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -28373,7 +28373,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -28700,7 +28700,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -28710,7 +28710,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -29206,7 +29206,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -29724,7 +29724,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30250,7 +30250,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30394,7 +30394,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30433,4 +30433,237 @@
     "time_dt": "2026-12-10T14:44:52.480470",
     "type_uid": 200401,
     "type_name": "Detection Finding: Create"
-}]
+},{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-s3-public-access",
+      "check_id": "fixture_s3_public_access",
+      "title": "S3 bucket public access is blocked",
+      "desc": "The S3 bucket is private; public access block is enabled."
+    },
+    "message": "The S3 bucket is private; public access block is enabled.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "public_access_enabled": false,
+          "block_public_access": true,
+          "encryption_enabled": true,
+          "environment": "production"
+        },
+        "group": {
+          "name": "s3"
+        },
+        "name": "fixture-private-bucket",
+        "region": "eu-west-1",
+        "type": "AwsS3Bucket",
+        "uid": "arn:aws:s3:::fixture-private-bucket"
+      }
+    ],
+    "risk_details": "The S3 bucket is private; public access block is enabled.",
+    "severity": "Informational",
+    "severity_id": 1,
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "The S3 bucket is private; public access block is enabled.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-ec2-ssh-ingress",
+      "check_id": "fixture_ec2_ssh_ingress",
+      "title": "Security group restricts SSH ingress",
+      "desc": "SSH port 22 is restricted to the approved administration range; no public access is allowed."
+    },
+    "message": "SSH port 22 is restricted to the approved administration range; no public access is allowed.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "public_access_enabled": false,
+          "ingress_rules": [
+            {
+              "protocol": "tcp",
+              "from_port": 22,
+              "to_port": 22,
+              "cidr": "198.51.100.0/24"
+            }
+          ]
+        },
+        "group": {
+          "name": "ec2"
+        },
+        "name": "fixture-ssh-security-group",
+        "region": "eu-west-1",
+        "type": "AwsEc2SecurityGroup",
+        "uid": "sg-fixture-ssh-001"
+      }
+    ],
+    "risk_details": "SSH port 22 is restricted to the approved administration range; no public access is allowed.",
+    "severity": "Informational",
+    "severity_id": 1,
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "SSH port 22 is restricted to the approved administration range; no public access is allowed.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-iam-mfa",
+      "check_id": "fixture_iam_user_mfa",
+      "title": "IAM user has MFA enabled for console access",
+      "desc": "MFA is enabled and required for this IAM user with console access."
+    },
+    "message": "MFA is enabled and required for this IAM user with console access.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "mfa_enabled": true,
+          "console_access": true
+        },
+        "group": {
+          "name": "iam"
+        },
+        "name": "fixture-operator",
+        "region": "eu-west-1",
+        "type": "AwsIamUser",
+        "uid": "arn:aws:iam::000000000000:user/fixture-operator"
+      }
+    ],
+    "risk_details": "MFA is enabled and required for this IAM user with console access.",
+    "severity": "Informational",
+    "severity_id": 1,
+    "status": "New",
+    "status_code": "PASS",
+    "status_detail": "MFA is enabled and required for this IAM user with console access.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  },{
+    "activity_name": "Findings",
+    "activity_id": 1,
+    "category_name": "Findings",
+    "category_uid": 2,
+    "class_name": "Finding",
+    "class_uid": 2004,
+    "cloud": {
+      "provider": "AWS",
+      "region": "eu-west-1"
+    },
+    "finding_info": {
+      "uid": "fixture-ec2-cve",
+      "check_id": "fixture_ec2_package_cve",
+      "title": "Synthetic software finding CVE-2099-00001",
+      "desc": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used."
+    },
+    "message": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "metadata": {
+      "product": {
+        "name": "Local synthetic fixture",
+        "vendor_name": "Project tests"
+      }
+    },
+    "remediation": {
+      "desc": "Review the configuration and validate the expected state."
+    },
+    "resources": [
+      {
+        "cloud_partition": "aws",
+        "data": {
+          "package": {
+            "name": "test-library",
+            "version": "1.2.3"
+          },
+          "environment": "test",
+          "fixture_only": true
+        },
+        "group": {
+          "name": "ec2"
+        },
+        "name": "fixture-vulnerable-app",
+        "region": "eu-west-1",
+        "type": "AwsEc2Instance",
+        "uid": "i-fixture-vulnerable-app-001"
+      }
+    ],
+    "risk_details": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "severity": "High",
+    "severity_id": 3,
+    "status": "New",
+    "status_code": "FAIL",
+    "status_detail": "Synthetic test scenario only: component test-library 1.2.3 references fictitious CVE-2099-00001; no external CVE data or NVD request is used.",
+    "time_dt": "2026-12-10T00:00:00Z",
+    "type_name": "Finding",
+    "type_uid": 200401,
+    "unmapped": {
+      "fixture": "synthetic-local-test"
+    }
+  }]
