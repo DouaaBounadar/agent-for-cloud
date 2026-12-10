@@ -1,0 +1,2 @@
+# Dépendance directe de l'interface web ; le cœur et les tests utilisent la bibliothèque standard.
+streamlit==1.47.1
