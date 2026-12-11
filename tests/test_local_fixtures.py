@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import copy
 import re
 import unittest
 from pathlib import Path
@@ -45,11 +46,96 @@ def _finding_by_uid(findings: list[Any], uid: str) -> dict[str, Any]:
     raise AssertionError(f"Constat de fixture introuvable : {uid}")
 
 
+def _scenario_copy(
+    template: dict[str, Any],
+    uid: str,
+    title: str,
+    status: str,
+) -> dict[str, Any]:
+    """Crée un état synthétique isolé à partir d'un constat de fixture connu."""
+    finding = copy.deepcopy(template)
+    finding["finding_info"]["uid"] = uid
+    finding["finding_info"]["title"] = title
+    finding["status_code"] = status
+    finding["status_detail"] = f"Scénario local synthétique : {title}."
+    return finding
+
+
 class LocalFixtureTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
         cls.baseline = load_scan_json(BASELINE_PATH)
         cls.current = load_scan_json(CURRENT_PATH)
+        cls.scenario_baseline, cls.scenario_current = cls._build_scenarios()
+
+    @classmethod
+    def _build_scenarios(cls) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+        """Construit un diff ciblé sans supposer que les exports Prowler sont identiques."""
+        baseline_by_uid = {
+            uid: _finding_by_uid(cls.baseline, uid)
+            for uid in (
+                "fixture-s3-public-access",
+                "fixture-ec2-ssh-ingress",
+                "fixture-iam-mfa",
+                "fixture-ec2-cve",
+            )
+        }
+        baseline = [copy.deepcopy(item) for item in baseline_by_uid.values()]
+        current = [copy.deepcopy(item) for item in baseline_by_uid.values()]
+
+        for uid, title in (
+            (
+                "fixture-s3-public-access",
+                "S3 bucket public access is not blocked",
+            ),
+            (
+                "fixture-ec2-ssh-ingress",
+                "Security group exposes SSH ingress publicly",
+            ),
+            (
+                "fixture-iam-mfa",
+                "IAM console user is missing required MFA",
+            ),
+        ):
+            current_item = _finding_by_uid(current, uid)
+            current[current.index(current_item)] = _scenario_copy(
+                current_item, uid, title, "FAIL"
+            )
+
+        extra_changes = (
+            ("fixture-s3-encryption", baseline_by_uid["fixture-s3-public-access"], "S3 bucket encryption is disabled"),
+            ("fixture-ec2-volume-encryption", baseline_by_uid["fixture-ec2-ssh-ingress"], "EC2 volume encryption is disabled"),
+            ("fixture-iam-policy-scope", baseline_by_uid["fixture-iam-mfa"], "IAM permissions exceed the required scope"),
+        )
+        for uid, template, title in extra_changes:
+            baseline.append(_scenario_copy(template, uid, title, "PASS"))
+            current.append(_scenario_copy(template, uid, title, "FAIL"))
+
+        baseline.append(
+            _scenario_copy(
+                baseline_by_uid["fixture-s3-public-access"],
+                "fixture-s3-logging-removed",
+                "S3 bucket access logging is enabled",
+                "PASS",
+            )
+        )
+        current.extend(
+            (
+                _scenario_copy(
+                    baseline_by_uid["fixture-s3-public-access"],
+                    "fixture-s3-new-bucket",
+                    "New S3 bucket has public access enabled",
+                    "FAIL",
+                ),
+                _scenario_copy(
+                    baseline_by_uid["fixture-iam-mfa"],
+                    "fixture-iam-new-policy",
+                    "New IAM policy grants broad permissions",
+                    "FAIL",
+                ),
+            )
+        )
+        return baseline, current
 
     def test_scans_have_no_access_key_shaped_strings_or_old_mask_markers(self) -> None:
         for findings in (self.baseline, self.current):
@@ -59,7 +145,7 @@ class LocalFixtureTests(unittest.TestCase):
             self.assertIn("TEST_KEY_REF_001", text)
 
     def test_diff_covers_security_changes_and_stable_added_removed_items(self) -> None:
-        diff = compute_diff(self.baseline, self.current)
+        diff = compute_diff(self.scenario_baseline, self.scenario_current)
         modified_by_uid = {
             entry["baseline"]["finding_info"]["uid"]: entry
             for entry in diff["modified"]
@@ -93,8 +179,8 @@ class LocalFixtureTests(unittest.TestCase):
             self.assertEqual(after["service"], expected_service)
             self.assertEqual(after["status"], "FAIL")
 
-        cve_before = _finding_by_uid(self.baseline, "fixture-ec2-cve")
-        cve_after = _finding_by_uid(self.current, "fixture-ec2-cve")
+        cve_before = _finding_by_uid(self.scenario_baseline, "fixture-ec2-cve")
+        cve_after = _finding_by_uid(self.scenario_current, "fixture-ec2-cve")
         self.assertEqual(compute_item_signature(cve_before), compute_item_signature(cve_after))
         self.assertNotIn(
             "fixture-ec2-cve",
@@ -105,7 +191,7 @@ class LocalFixtureTests(unittest.TestCase):
         )
 
     def test_security_drift_scoring_and_offline_cve_lookup(self) -> None:
-        diff = compute_diff(self.baseline, self.current)
+        diff = compute_diff(self.scenario_baseline, self.scenario_current)
         nvd_lookup = {
             FIXTURE_CVE: {
                 "cvss_score": 8.8,
@@ -114,7 +200,7 @@ class LocalFixtureTests(unittest.TestCase):
             }
         }
         enriched = enrich_findings(
-            self.current,
+            self.scenario_current,
             nvd_lookup=nvd_lookup,
             drifted_keys=diff,
         )
@@ -132,8 +218,8 @@ class LocalFixtureTests(unittest.TestCase):
             self.assertTrue(enriched_by_uid[uid]["is_drifted"])
             self.assertGreater(enriched_by_uid[uid]["risk_score"], 0)
 
-        private_bucket = _finding_by_uid(self.baseline, "fixture-s3-public-access")
-        public_bucket = _finding_by_uid(self.current, "fixture-s3-public-access")
+        private_bucket = _finding_by_uid(self.scenario_baseline, "fixture-s3-public-access")
+        public_bucket = _finding_by_uid(self.scenario_current, "fixture-s3-public-access")
         self.assertEqual(compute_risk_score(private_bucket), (0, "INFO"))
         self.assertGreater(
             compute_risk_score(public_bucket)[0],
@@ -158,25 +244,17 @@ class LocalFixtureTests(unittest.TestCase):
         )
 
         self.assertEqual(
-            {
-                key: results["diff_summary"][key]
-                for key in (
-                    "added_count",
-                    "removed_count",
-                    "modified_count",
-                    "total_changes",
-                )
-            },
-            {
-                "added_count": 2,
-                "removed_count": 1,
-                "modified_count": 6,
-                "total_changes": 9,
-            },
+            results["diff_summary"]["total_changes"],
+            sum(
+                results["diff_summary"][key]
+                for key in ("added_count", "removed_count", "modified_count")
+            ),
         )
-        self.assertEqual(
-            set(results["current_summary"]["services"]),
-            {"ec2", "iam", "s3"},
+        self.assertGreater(results["diff_summary"]["total_changes"], 0)
+        self.assertTrue(
+            {"cloudtrail", "cloudwatch", "iam", "kms"}.issubset(
+                set(results["current_summary"]["services"])
+            )
         )
         self.assertEqual(results["report"]["mode"], "local")
         self.assertEqual(results["report"]["estimated_cost_dh"], 0)

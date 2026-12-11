@@ -48,6 +48,33 @@ pas une politique IAM en lecture seule ; utiliser un principal sandbox aux
 permissions minimales. La pagination n'est pas automatique. Le collecteur
 n'est pas appelé par `run_pipeline` ou le dashboard.
 
+## Collecte Boto3 facultative
+
+`data/local/boto3_collector.py` est un script séparé qui interroge AWS en
+lecture seule dans `eu-west-3` et écrit `data/local/aws_inventory_boto3.json`.
+Contrairement au pipeline JSON local, son exécution effectue des appels AWS :
+ne le lancez que pour un compte que vous êtes autorisé à auditer. Les valeurs
+des variables d'environnement Lambda ne sont pas copiées dans l'inventaire.
+L'identité du compte, les ARN, politiques et métadonnées de ressources peuvent
+néanmoins être sensibles ; le fichier de sortie est ignoré par Git.
+
+Le principal doit disposer uniquement des actions de lecture nécessaires :
+STS `GetCallerIdentity`; IAM `ListUsers`, `ListMFADevices`, `ListAccessKeys`,
+`ListAttachedUserPolicies`, `ListRoles`, `ListAttachedRolePolicies` et
+`ListPolicies`; CloudTrail `DescribeTrails` / `GetTrailStatus`; CloudWatch
+`DescribeAlarms`; CloudWatch Logs `DescribeLogGroups` /
+`DescribeMetricFilters`; KMS `ListKeys`, `DescribeKey` et
+`GetKeyRotationStatus`; S3 `ListAllMyBuckets`, `GetBucketLocation`,
+`GetBucketPublicAccessBlock`, `GetEncryptionConfiguration` et
+`GetBucketVersioning`; EC2 `DescribeVpcs` / `DescribeSecurityGroups`; GuardDuty
+`ListDetectors` / `GetDetector`; Lambda `ListFunctions` /
+`GetFunctionConfiguration`; SNS `ListTopics` / `GetTopicAttributes`; SQS
+`ListQueues` / `GetQueueAttributes`; API Gateway `GET` sur les API REST et
+HTTP. Un refus de permission reste visible dans `errors` et ne doit pas être
+interprété comme une configuration absente. La collecte réelle n'a pas été
+validée ici avec des identifiants AWS ; les tests utilisent des clients
+simulés.
+
 Le pipeline expose les alertes CRITICAL/HIGH et les dérives de sécurité
 prioritaires dans `results["alerts"]` et `results["alert_summary"]`. Le rapport
 local et le tableau de bord les présentent avec des vérifications adaptées aux
@@ -101,8 +128,8 @@ py -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Le pipeline et les tests utilisent la bibliothèque standard Python. Seule
-l'interface web requiert Streamlit.
+Le pipeline local et les tests utilisent la bibliothèque standard Python. Le
+collecteur AWS requiert Boto3 et l'interface web requiert Streamlit.
 
 ## Utilisation
 
@@ -156,9 +183,21 @@ Lancer le tableau de bord :
 streamlit run frontend\app.py
 ```
 
+Exécuter explicitement le collecteur AWS (appels en lecture seule) :
+
+```powershell
+python data\local\boto3_collector.py
+```
+
 Exécuter tous les tests, y compris le garde-fou qui bloque les points d'entrée
 réseau pendant le pipeline local :
 
 ```powershell
 python -m unittest discover -v
+```
+
+Tester les adaptateurs Boto3 sans requête AWS :
+
+```powershell
+python -m unittest tests.test_boto3_collector -v
 ```

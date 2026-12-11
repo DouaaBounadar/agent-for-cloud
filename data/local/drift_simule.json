@@ -26146,7 +26146,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26156,7 +26156,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/ViewOnlyAccess",
             "type": "AwsIamUser",
@@ -26472,7 +26472,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26482,7 +26482,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/AmazonRDSReadOnlyAccess",
             "type": "AwsIamUser",
@@ -26798,7 +26798,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -26808,7 +26808,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm/SecurityAudit",
             "type": "AwsIamUser",
@@ -30334,7 +30334,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -30930,7 +30930,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -30940,7 +30940,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -31181,7 +31181,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -31191,7 +31191,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -31991,7 +31991,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -32173,7 +32173,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -32183,7 +32183,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -32569,7 +32569,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -32579,7 +32579,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -32906,7 +32906,7 @@
                     "inline_policies": [],
                     "tags": [
                         {
-                            "Key": "AKIAZPN2ZPBVSLELA72J",
+                            "Key": "TEST_KEY_REF_001",
                             "Value": "Cle PFM Master M2 - Agentique CSPM - boto3 local"
                         }
                     ]
@@ -32916,7 +32916,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -33412,7 +33412,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -33930,7 +33930,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -34456,7 +34456,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",
@@ -34600,7 +34600,7 @@
                 "name": "iam"
             },
             "labels": [
-                "AKIAZPN2ZPBVSLELA72J:Cle PFM Master M2 - Agentique CSPM - boto3 local"
+                "TEST_KEY_REF_001:Cle PFM Master M2 - Agentique CSPM - boto3 local"
             ],
             "name": "auditeur-pfm",
             "type": "AwsIamUser",

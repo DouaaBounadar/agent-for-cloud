@@ -4,5 +4,6 @@ __pycache__/
 .env
 output/
 data/aws_scans/
+data/local/aws_inventory_boto3.json
 *.db
 *.sqlite*
